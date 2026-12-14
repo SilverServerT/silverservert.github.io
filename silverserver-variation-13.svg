@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" role="img" aria-label="SilverServer logo, S-shaped rack">
+  <defs><linearGradient id="metal" x1="30" y1="35" x2="205" y2="200" gradientUnits="userSpaceOnUse"><stop stop-color="#DDE4E9"/><stop offset="1" stop-color="#74828D"/></linearGradient></defs>
+  <path d="M184 60H73c-14 0-22 8-22 20v14c0 12 8 20 22 20h91c14 0 22 8 22 20v14c0 12-8 20-22 20H51" fill="none" stroke="url(#metal)" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="181" cy="60" r="7" fill="#50C8F2"/><circle cx="54" cy="168" r="7" fill="#50C8F2"/>
+  <text x="250" y="151" fill="#34424D" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="76" font-weight="650" letter-spacing="-3">SilverServer</text>
+</svg>
